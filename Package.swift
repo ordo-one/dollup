@@ -51,20 +51,20 @@ let package: Package = .init(
 var binary: Target {
     var url: String {
         #if os(macOS)
-        "https://get.rarestype.com/dollup/1.4.0/macOS-arm64/dollup.artifactbundle.zip"
+        "https://get.rarestype.com/dollup/1.4.1/macOS-arm64/dollup.artifactbundle.zip"
         #elseif arch(x86_64)
-        "https://get.rarestype.com/dollup/1.4.0/Linux-x86_64/dollup.artifactbundle.zip"
+        "https://get.rarestype.com/dollup/1.4.1/Linux-x86_64/dollup.artifactbundle.zip"
         #else
-        "https://get.rarestype.com/dollup/1.4.0/Linux-aarch64/dollup.artifactbundle.zip"
+        "https://get.rarestype.com/dollup/1.4.1/Linux-aarch64/dollup.artifactbundle.zip"
         #endif
     }
     var checksum: String {
         #if os(macOS)
-        "cc8f8e295d6127217e228a40549c012a8158ef39fdccfa72ac5d7a3b602e41e0"
+        "e7ec19fcfe8d39b1bd2c0538ffb56135c150a716a4bc73c33bc04cb8f07bf907"
         #elseif arch(x86_64)
-        "9eb610db51f47671045795f55e5c44052d084f57b589456c08ba071f0d90ac04"
+        "5fca0645e0f39868ac025d103bb43c94f1381c8f86529d40cbe6cc4904f4b5f8"
         #else
-        "9eb29556e7c4cd001ed4a512e2545402ac6c22dbe55f2f0c3bbbe61c7d3acc4b"
+        "8cb94b51b83a3285aa4bdb993bf2ccf4d89f470abf0d3d3851e4cf802295cdc5"
         #endif
     }
 
